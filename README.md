@@ -16,7 +16,7 @@ Streamlit ve Google Gemini API kullanarak PDF ve TXT belgelerini seçilen özetl
 - Google Gemini API
 - `python-dotenv`
 
-### Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 
 1. Depoyu klonlayın ve proje klasörüne girin.
 2. Gerekli paketleri import edin.
