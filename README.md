@@ -26,4 +26,4 @@ Streamlit ve Google Gemini API kullanarak PDF ve TXT belgelerini seçilen özetl
 3. Proje kökünde bir secret.env dosyası oluşturun ve API Key'inizi ekleyin.
    - GEMINI_API_KEY=api_anahtariniz 
 4. Uygulamayı başlatın.
-   - python -m streamlit  run dosyaadi.py 
+   - python -m streamlit run app.py 
